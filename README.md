@@ -29,7 +29,7 @@
 
 本阶段围绕发布书籍、检索与查看、下单预留、取消订单四项核心业务，完成类图、顺序图、协作图、状态图和活动图，并进行跨模型一致性走查。共享设计入口为 [design/](design/)。
 
-- 许文博（顺序图）：5 张正常/异常交互顺序图，见 [design/sequence/](design/sequence/)。
+- 许文博（顺序图）：5 张正常/异常交互顺序图，见 [design/sequence/](design/sequence/)；个人报告另补录小组共享类图、状态图和活动图的图片与说明。
 - 王伟锋（协作图，C 部分）：5 张通信图、对象与消息对应表、10 个场景走查汇总、D 状态图/活动图检查结论，见 [design/collaboration/](design/collaboration/)、[design/walkthrough/](design/walkthrough/) 和 [design/cross-check/](design/cross-check/)。
 - 类图（A）见 [订单取消相关类图](design/订单取消/01_取消相关类图.svg)；状态图、活动图（D）见 [状态图目录](<design/UML/Statechart Diagram/>) 和 [活动图目录](<design/UML/Activity Diagram/>)。
 - 实验三共享模型统一采用 `book_listing`、`reservation_order`、`user_account` 及 `AVAILABLE/RESERVED`、`ACTIVE/CANCELLED` 命名；实验二发布模块的 `book`/`ON_SALE` 命名差异已记录在走查的 R-01，正式建库前需组内统一。
@@ -66,7 +66,7 @@
 - [实验三场景走查汇总](design/walkthrough/scenarios.md)
 - [实验三状态图/活动图交叉检查结论](design/cross-check/state-activity-check.md)
 - [实验三个人报告（王伟锋）](docs/reports/实验三/32406300079_王伟锋_实验三.docx)
-- [实验三个人报告（许文博）](docs/reports/实验三/32406300083_许文博_实验三.docx)
+- [实验三个人报告（许文博：顺序图及补充的类图、状态图、活动图）](docs/reports/实验三/32406300083_许文博_实验三.docx)
 - [实验三个人报告（吴锦森）](docs/reports/实验三/3240630082_吴锦森_实验三.docx)
 - [实验三个人报告（林航）](docs/reports/实验三/32406300081_林航_实验三.docx)
 - [AI Agent 开发规范](AGENTS.md)
