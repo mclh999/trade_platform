@@ -49,6 +49,16 @@
 - 互评记录（第 18 组审第 19 组）：[互评记录_第18组审第19组.docx](docs/reports/实验二/互评记录_第18组审第19组.docx)，按《03_实验二_互评与提交记录》模板填写第 1～4 项；结论为：概念模型需修改、表结构与约束需修改、表间关系图需修改、业务场景符合。意见处理、修订后复核与提交入口由第 19 组填写。
 - 当前两套材料对用户、书籍、订单的命名和状态值尚未统一（例如 `app_user` / `user_account`、`book` / `book_listing`、`ON_SALE` / `AVAILABLE`）；正式合并建库前需组内确认统一命名，暂不覆盖任何一方已提交内容。
 
+## 第 18 组答辩
+
+两版答辩综合三个实验的 12 份个人报告，并用建表 SQL、UML 原图和场景走查核对规则。共享设计保留取消历史，并限制同一本书最多只有一条有效订单。不同模块的表名和分类表示仍待统一，组级走查结论留待真实数据库验证。
+
+- AgentBuff Presentation（11 页）：[PowerPoint](docs/reports/小组答辩/第18组-答辩-AgentBuff.pptx) · [网页演示](docs/reports/小组答辩/第18组-答辩-AgentBuff.html)
+- Guizang PPT Skill（12 页）：[PowerPoint](docs/reports/小组答辩/第18组-答辩-归藏Swiss.pptx) · [网页演示与提词卡](docs/reports/小组答辩/第18组-答辩-归藏Swiss.html)
+- 归藏 Swiss 图文重制版（19 页）：按三个实验和四位成员排页，配报告原图、图注和逐页提词卡。[PowerPoint](docs/reports/小组答辩/第18组-答辩-归藏Swiss-图文重制版.pptx) · [网页演示](docs/reports/小组答辩/第18组-答辩-归藏Swiss-图文重制版.html)
+- 归藏 Swiss 8 页现场版：按发布、检索、预留、取消排页，图旁正文可直接照读。[PowerPoint](docs/reports/小组答辩/第18组-答辩-归藏Swiss-8页现场版.pptx) · [网页演示](docs/reports/小组答辩/第18组-答辩-归藏Swiss-8页现场版.html)
+- [资料来源与成员分工](docs/reports/小组答辩/答辩材料说明.md)
+
 ## 文档入口
 
 - [实验一需求分析材料](docs/reports/实验一/)
